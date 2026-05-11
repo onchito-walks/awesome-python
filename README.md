@@ -1090,6 +1090,7 @@ _Libraries for storing and parsing configuration options._
 
 ### Cryptography
 
+- [RustChain](https://github.com/Scottcjn/Rustchain) — Proof-of-Antiquity blockchain with tenure-based mining rewards and decentralized bounties.
 - [cryptography](https://github.com/pyca/cryptography) - A package designed to expose cryptographic primitives and recipes to Python developers.
 - [paramiko](https://github.com/paramiko/paramiko) - The leading native Python SSHv2 protocol library.
 - [pynacl](https://github.com/pyca/pynacl) - Python binding to the Networking and Cryptography (NaCl) library.
